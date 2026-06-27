@@ -1,0 +1,6 @@
+{
+  "name": "Ghosh Supplier",
+  "description": "Complete production-ready web application for a plumbing materials shop to manage daily sales, stock inventory, products, and customer billing.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

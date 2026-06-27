@@ -1,0 +1,114 @@
+{
+  "schema": {
+    "products": {
+      "product_name": "string",
+      "category": "string",
+      "brand": "string",
+      "unit": "string",
+      "purchase_price": "number",
+      "selling_price": "number",
+      "stock": "number",
+      "minimum_stock": "number",
+      "gst_percent": "number",
+      "hsn_code": "string",
+      "supplier_name": "string",
+      "location": "string",
+      "status": "string",
+      "created_at": "timestamp"
+    },
+    "customers": {
+      "name": "string",
+      "phone": "string",
+      "address": "string",
+      "gst_number": "string",
+      "outstanding_amount": "number",
+      "created_at": "timestamp"
+    },
+    "suppliers": {
+      "name": "string",
+      "phone": "string",
+      "address": "string",
+      "gst_number": "string",
+      "pending_payment": "number",
+      "created_at": "timestamp"
+    },
+    "sales": {
+      "invoice_no": "string",
+      "customer_id": "string",
+      "customer_name": "string",
+      "date": "timestamp",
+      "total_amount": "number",
+      "discount": "number",
+      "gst_amount": "number",
+      "payment_mode": "string",
+      "items": "array",
+      "created_at": "timestamp",
+      "created_by": "string"
+    },
+    "purchases": {
+      "supplier_id": "string",
+      "supplier_name": "string",
+      "date": "timestamp",
+      "total_amount": "number",
+      "gst_amount": "number",
+      "items": "array",
+      "created_at": "timestamp",
+      "created_by": "string"
+    },
+    "stock_history": {
+      "product_id": "string",
+      "type": "string",
+      "quantity": "number",
+      "date": "timestamp",
+      "remarks": "string",
+      "created_by": "string"
+    },
+    "users": {
+      "email": "string",
+      "role": "string",
+      "name": "string",
+      "created_at": "timestamp"
+    },
+    "settings": {
+      "shop_name": "string",
+      "gst_number": "string",
+      "address": "string",
+      "phone": "string",
+      "invoice_footer": "string"
+    }
+  },
+  "security": {
+    "products": {
+      "read": "auth",
+      "write": "auth"
+    },
+    "customers": {
+      "read": "auth",
+      "write": "auth"
+    },
+    "suppliers": {
+      "read": "auth",
+      "write": "auth"
+    },
+    "sales": {
+      "read": "auth",
+      "write": "auth"
+    },
+    "purchases": {
+      "read": "auth",
+      "write": "auth"
+    },
+    "stock_history": {
+      "read": "auth",
+      "write": "auth"
+    },
+    "users": {
+      "read": "auth",
+      "write": "auth"
+    },
+    "settings": {
+      "read": "auth",
+      "write": "auth"
+    }
+  }
+}
